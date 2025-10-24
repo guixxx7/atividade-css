@@ -1,0 +1,27 @@
+div {
+
+    width: 200px;
+    height: 200px;
+
+}
+
+.caixa1 {
+   padding: 20px;
+  border: 10px solid rgb(0, 0, 0); 
+  background-color: cadetblue;
+}
+
+.caixa2 {
+    background-color: gold;
+    border-top: 20px solid black;
+    border-bottom: 20px solid black;
+    border-left: 10px solid black;
+    border-right: 10px solid black;
+    margin-left: 260px;
+}
+
+.caixa3 {
+    background-color: indianred;
+    border: 10px solid black;
+    margin-left: 40px;
+}
